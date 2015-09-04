@@ -65,27 +65,27 @@ This method contains all the names of the ships in the game. Each ship also has 
 
 As the gird is divided into tiles, this method provides the 'states' of the tiles. The states are, 
 
-*Sea
+* Sea
 
-*Miss
+* Miss
 
-*Ship
+* Ship
 
-*Hit
+* Hit
 	
 ###ResultOfAttack
 
 This method contains the result of an attack. The results are,
 
-*Hit
+* Hit
 
-*Miss
+* Miss
 
-*Detroyed
+* Detroyed
 
-*ShotAlready
+* ShotAlready
 
-*Gameover
+* Gameover
 
 ###Direction
 
