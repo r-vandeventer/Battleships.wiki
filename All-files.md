@@ -14,15 +14,24 @@ This method is used to manage user input and controlling the game (managing atta
 	
 ###GameState 
 
-This method holds all the states of the game, the different states are 
+This method holds all the states of the game, the different states are
+ 
 *Viewingmainmenu
+
 *Viewinggamemenu
+
 *Viewinghighscores
+
 *Alteringsettings
+
 *Deploying
+
 *Discovering
+
 *EndingGame
+
 *Quitting
+
 
 ###EndingGameController
 
@@ -55,18 +64,27 @@ This method contains all the names of the ships in the game. Each ship also has 
 ###TileView 
 
 As the gird is divided into tiles, this method provides the 'states' of the tiles. The states are, 
+
 *Sea
+
 *Miss
+
 *Ship
+
 *Hit
 	
 ###ResultOfAttack
 
 This method contains the result of an attack. The results are,
+
 *Hit
+
 *Miss
+
 *Detroyed
+
 *ShotAlready
+
 *Gameover
 
 ###Direction
