@@ -15,3 +15,6 @@
 * Maven_pro_regular.ttf
 
 * FileDialog.txt
+
+* HighScoreController
+  ReadHighScore() 
