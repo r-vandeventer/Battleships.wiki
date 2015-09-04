@@ -47,3 +47,66 @@ This method draws all the menus in the game and handles user input for the menus
 ###UtilityFunctions 
 
 This method provides the methods for mouse clicks, updates animations (adding and stopping animations)
+
+###ShipName
+
+This method contains all the names of the ships in the game. Each ship also has number indicating the number of grids the ships takes.
+
+###TileView 
+
+As the gird is divided into tiles, this method provides the 'states' of the tiles. The states are, 
+*Sea
+*Miss
+*Ship
+*Hit
+	
+###ResultOfAttack
+
+This method contains the result of an attack. The results are,
+*Hit
+*Miss
+*Detroyed
+*ShotAlready
+*Gameover
+
+###Direction
+
+This method contains the direction a ship can be moved in the grid.
+	
+###AIOption
+
+This method contains the levels of the AI in the game 
+	
+###ISeaGrid
+
+###AttackResult
+
+This method gives the necessary results after the user/AI makes a shot.
+	
+###SeaGridAdapter
+
+###BattleShipsGame
+
+This method adds the two players to the game, have their ships deployed. Switch players after an attack (if missed). Assigns the enemy grid to each players. Will also check if a player has been destroyed 
+	
+###Ship 
+
+This method gives all the details about the ships. Gives the size, hits taken, row & column its in, direction, if its deployed or destroyed.
+	
+###Tile
+
+###AIMediumPlayer
+
+This is the medium level AI, in this level the AI player will destroy a ship if found. The AI has two states which are searching for a ship and targeting a ship. The Player will generate random coordinates to attack only if it hasn't found a ship or has destroyed a ship and is finding for a new one.
+	
+###AIPlayer 
+
+This is the easy level AI, in this level the player can randomly deploy ships and can generate random tiles to shoot.
+
+###SeaGrid
+
+This is the grid in which both players ships are being deployed. This method provides the number of ships destroyed, check if all the ships are deployed, moves ships within the seagrid,  adds a ship to the seagrid.
+	
+###AIHardPlayer 
+
+This is the hard level AI, the AI will know the direction of the ship if it has hit two tiles and will destroy the ship. The AI also can recognise if it has hit multiple ships or just one ship.
