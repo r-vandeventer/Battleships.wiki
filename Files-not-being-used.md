@@ -17,4 +17,5 @@
 * FileDialog.txt
 
 * HighScoreController
-  ReadHighScore() 
+ 
+ ReadHighScore() 
