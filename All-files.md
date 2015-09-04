@@ -16,21 +16,21 @@ This method is used to manage user input and controlling the game (managing atta
 
 This method holds all the states of the game, the different states are
  
-*Viewingmainmenu
+* Viewingmainmenu
 
-*Viewinggamemenu
+* Viewinggamemenu
 
-*Viewinghighscores
+* Viewinghighscores
 
-*Alteringsettings
+* Alteringsettings
 
-*Deploying
+* Deploying
 
-*Discovering
+* Discovering
 
-*EndingGame
+* EndingGame
 
-*Quitting
+* Quitting
 
 
 ###EndingGameController
