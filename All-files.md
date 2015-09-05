@@ -4,34 +4,24 @@ This is the method which starts the game. It opens a graphics window using SwinG
 
 ###GameResources
 
-This method loads all the resources required for the game.Loads fonts, images, sounds, music
-The method also frees all the resources when the game is ending 
+This method loads all the resources required for the game.Loads fonts, images, sounds, music.The method also frees all the resources when the game is ending 
 	
 ###GameController 
 
 This method is used to manage user input and controlling the game (managing attacks, misses, ai attacks etc). It also displays the current state of the game
-
 	
 ###GameState 
 
-This method holds all the states of the game, the different states are
- 
+This method holds all the states of the game, the different states are 
+
 * Viewingmainmenu
-
 * Viewinggamemenu
-
 * Viewinghighscores
-
 * Alteringsettings
-
 * Deploying
-
 * Discovering
-
 * EndingGame
-
 * Quitting
-
 
 ###EndingGameController
 
@@ -39,11 +29,12 @@ This method is called when the game is ending. The method notifies if the user h
 	
 ###DiscoveryController
 
-This method handles the battle phase of the game. Handles user input (esc and left click). Does the 'attacking' of the user. (DrawDiscovery = ?)
+This method handles the battle phase of the game. Handles user input (esc and left click). Does the 'attacking' of the user.
+* (DrawDiscovery = ?)
 	
 ###DeploymentController
 
-This method control the deployment of ships at the start of the game. Enables the user to select a ship and move within the grid.
+This method control the deployment of ships at the start of the game.Draws the deployment grid for the user to enables the user to select a ship and move within the grid.
 
 ###HighScoreController
 
@@ -56,7 +47,7 @@ This method draws all the menus in the game and handles user input for the menus
 ###UtilityFunctions 
 
 This method provides the methods for mouse clicks, updates animations (adding and stopping animations)
-
+	
 ###ShipName
 
 This method contains all the names of the ships in the game. Each ship also has number indicating the number of grids the ships takes.
@@ -66,11 +57,8 @@ This method contains all the names of the ships in the game. Each ship also has 
 As the gird is divided into tiles, this method provides the 'states' of the tiles. The states are, 
 
 * Sea
-
 * Miss
-
 * Ship
-
 * Hit
 	
 ###ResultOfAttack
@@ -78,28 +66,32 @@ As the gird is divided into tiles, this method provides the 'states' of the tile
 This method contains the result of an attack. The results are,
 
 * Hit
-
 * Miss
-
 * Detroyed
-
 * ShotAlready
-
 * Gameover
 
 ###Direction
 
 This method contains the direction a ship can be moved in the grid.
+* LeftRight
+* UpDown
 	
 ###AIOption
 
 This method contains the levels of the AI in the game 
+
+* Easy
+* Medium
+* Hard
 	
 ###ISeaGrid
 
+Defines the read only interface of the grid. This file enables each player to see and attack their opponents grid.
+
 ###AttackResult
 
-This method gives the necessary results after the user/AI makes a shot.
+This method gives the necessary results after the user/AI makes a shot. Has the row and column where attack took place.
 	
 ###SeaGridAdapter
 
@@ -112,6 +104,8 @@ This method adds the two players to the game, have their ships deployed. Switch 
 This method gives all the details about the ships. Gives the size, hits taken, row & column its in, direction, if its deployed or destroyed.
 	
 ###Tile
+
+A tile knows its location on the grid. This class will determine if the attack was on a ship.
 
 ###AIMediumPlayer
 
