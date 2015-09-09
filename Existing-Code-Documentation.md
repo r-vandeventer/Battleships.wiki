@@ -38,14 +38,19 @@ The headers consist only of a short summary of the function of each file. This m
 * BattleShipsGame.vb
 * Direction.vb
 * ISeaGrid.vb
+* GameResources.vb (added in code doc 09/09/2015)
+* Player.vb (added in code doc 09/09/2015)
+* Ship.vb (added in code doc 09/09/2015)
 
 ###Lacks a header
+(to be removed after approval)
 Simple fix, read code and determine suitable header.
 * GameResources.vb
 `Small spacing error in commenting before method.`
 `Some private functions lack summaries.`
 
 ###Some methods lack comments
+(to be removed after approval)
 These files will need to be analysed to determine the best description of some missing function comments.
 * Player.vb
 * Ship.vb
