@@ -8,8 +8,6 @@ Must be informed on how to get the menu when in game.
 
 * No high scores are being recorded
 
-* No back button/method to go back to the main menu
-
 * No easy AI player is selected only Medium and Hard AI players are chosen
 
 GameController - StartGame()
